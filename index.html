@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #4a4aef;
+      padding: 20px;
+      color: white;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+      margin-top: 20px;
+    }
+
+    .profile-card {
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0px 0px 10px #b9b9b9;
+      animation: fadeIn 1s ease;
+    }
+
+    .profile-card img {
+      width: 150px;
+      height:150px;
+      border-radius: 50%;
+      display: block;
+      margin: auto;
+      border: 5px solid #4a4aef;
+    }
+
+    .profile-name {
+      text-align: center;
+      font-size: 26px;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    .profile-about {
+      text-align: center;
+      font-size: 16px;
+      color: #4a4a4a;
+      margin-top: 10px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      margin-top: 25px;
+      color: #4a4aef;
+      font-weight: bold;
+    }
+
+    .skills-list li {
+      font-size: 17px;
+      margin: 8px 0;
+    }
+
+    button {
+      padding: 12px 20px;
+      background: #4a4aef;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      display: block;
+      margin: 25px auto;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #2d2dd9;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <header>My Profile Page</header>
+
+  <div class="container">
+    <div class="profile-card">
+      <img src="https://via.placeholder.com/150" alt="Profile Pic" />
+
+      <div class="profile-name">Your Name Here</div>
+
+      <div class="profile-about">
+        I am a passionate developer who loves coding, web design, and learning new technologies.
+      </div>
+
+      <div class="section-title">Skills</div>
+      <ul class="skills-list">
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python / Java / C++</li>
+        <li>MongoDB / SQL</li>
+        <li>Frontend & Backend Development</li>
+      </ul>
+
+      <div class="section-title">Contact</div>
+      <p>Email: yourmail@gmail.com</p>
+      <p>Phone: 9876543210</p>
+
+      <!-- Button to open another page -->
+      <button onclick="openProfileDetails()">Open Profile Details</button>
+    </div>
+  </div>
+
+  <script>
+    function openProfileDetails() {
+      window.location.href = "profile-details.html"; 
+    }
+  </script>
+</body>
+</html>
